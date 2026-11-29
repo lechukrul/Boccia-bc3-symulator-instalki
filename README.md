@@ -98,4 +98,7 @@ pokazuje w rogu ekranu okolicę jacka z góry.
   Symulator dopasowuje do tego toczenie tej bili. Bez kalibracji działają
   ustawienia domyślne.
 - Zestaw, pomiary i wyniki ćwiczeń można zapisać do pliku i wczytać na innym
-  komputerze.
+  komputerze. Przy zapisie zestawu i pomiarów otwiera się okno, w którym
+  wybierasz folder i nazwę pliku. Nazwa wczytanego lub zapisanego zestawu jest
+  widoczna w panelu „zestaw bil”, a w panelu kalibracji widać, dla którego
+  zestawu są pomiary.
