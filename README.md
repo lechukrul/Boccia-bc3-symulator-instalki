@@ -86,7 +86,11 @@ pokazuje w rogu ekranu okolicę jacka z góry.
   zdejmuje ostatnią, „wyczyść” — wszystkie.
 - **Mecz** — 4 endy, dwie rampy (czerwona i niebieska), jedna osoba rzuca za
   obie strony. Program pilnuje kolejki (rzuca strona dalsza od jacka) i po
-  każdym rzucie pokazuje, jaki byłby wynik endu.
+  każdym rzucie pokazuje, jaki byłby wynik endu. Przycisk „pomiary” pokazuje
+  tabelę dla bil gracza, który teraz rzuca: na ile metrów leci każda bila
+  z każdego oznaczenia na rampie (licząc od końca rampy). Gwiazdka (*) –
+  odległość zmierzona w kalibracji; bez gwiazdki – odległość wyliczona przez
+  program. Podświetlony wiersz – oznaczenie ustawione teraz na rampie.
 - **Perfekty** — ćwiczenie: jack i jedna bila, celem jest położyć ją tuż przy
   jacku tak, żeby zasłonić go przeciwnikowi. Każdy rzut dostaje ocenę w %.
 
